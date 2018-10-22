@@ -6,10 +6,7 @@ Welcome to the cmautomation wiki!
 - [Home](Home)
 - [Abstract](Abstract)
 - [Introduction](#Introduction)
-
-METHODOLOGY AND RESULTS
-
-- [Introduction](#Introduction-2)
+- [Methodology and results](#METHODOLOGY)
   * [Sub-heading](#sub-heading-2)
     + [Sub-sub-heading](#sub-sub-heading-2)
 
