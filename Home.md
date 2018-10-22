@@ -20,3 +20,4 @@ Welcome to the cmautomation wiki!
   * [Acceptance Tests](Acceptance-Tests-2.0)
 - [Conclusions and Recommendation](Conclusions-and-Recommendations)
 - [Credits, License, AND References](CREDITS,-LICENSE,-AND-REFERENCES)
+- [Appendix A](Appendix-A)
