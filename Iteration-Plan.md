@@ -40,7 +40,7 @@
 |Create SQL query to list defects| Farhana      |    2 |4 |
 | Document list functionality | Michael      |    2 |2 |
 
-*Create/Update/Delete Deployment Plan**
+**Create/Update/Delete Deployment Plan**
 
 | **Task: Functionalities**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
