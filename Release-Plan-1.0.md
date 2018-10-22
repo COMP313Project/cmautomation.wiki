@@ -31,4 +31,16 @@ Release 1- Iteration 2:
 | 2.      | A user can view the defect dependency while creating deployment plan      |   18 |
 | 3. | A user can search deployment list plan using Application and Deployment Title.      |    20 |
 
-![](https://gyazo.com/4fff8899dbbe2370c8480aee70664e10)
+
+|Release 1|
+|:-------------:|
+|**Iteration 1**|
+|User can login with proper credential|
+|Defects must be imported on the system for system to start its functionality or process.|
+|A user can search defects with defect ID. |
+|A user can view all the defect list and defect fix details|
+|CMA can enter defect fix information for each defect.|
+|**Iteration 2**|
+|CMA can group defects for deployment.|
+|CMA can Create/Update/Delete the deployment plan for different application and environments.|
+|A user can view the list of all scheduled deployment plan.|
