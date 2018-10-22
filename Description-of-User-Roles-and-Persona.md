@@ -38,6 +38,7 @@
   * QA will ensure that the defects/changes meet various quality check points after deployment in any environment.
   * QA will be the final authority to pass or fail a test.
   * They are supposed to update quality related information in the app and should be given limited access.
+
 **User with View permission**
 * Frequency: Irregular  
 * Level of expertise on the domain: Expert
