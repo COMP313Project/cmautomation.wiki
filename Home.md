@@ -1,6 +1,6 @@
 Welcome to the cmautomation wiki!
 
-CM AUTOMATION TOOL
+##  CM AUTOMATION TOOL
 
 - [Heading](#heading)
   * [Sub-heading](#sub-heading)
