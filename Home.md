@@ -11,3 +11,4 @@ Welcome to the cmautomation wiki!
   * [Consolidated User Roles](#Consolidated-User-Roles)
   * [Description of User Roles and Persona](#Description-of-User-Roles-and-Persona)
   * [Additional-Documentation](#Additional-Documentation)
+- [Release 1.0](#Release-1.0)
