@@ -3,7 +3,7 @@
 | **Task: User Log In**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
 | Design Log In UI      | Sukhpartap| 2 |4 |
-| Implement Authentication Database      | Farhana      |   3 |5 |
+| Implement Authentication Database      | Farhana      |   3 |4 |
 | Implement Authorization Database | Farhana      |    4 |4 |
 | Documentation Auth process in the user guide. | Michael      |    2 |2 |
 
@@ -11,50 +11,59 @@
 
 | **Task: Importing Defects**    | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
-| Creating Defect Data      | Farhana| 2 |4 |
+| Creating Defect Data      | Farhana| 2 |3|
 
 **Search Defect**
 
 | **Task: Search Defect**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
-| Design Basic Search Box     | Sukhpartap| 2 |4 |
+| Design Basic Search Box     | Sukhpartap| 2 |2 |
 | Code Basic search functionality      | Devdas      |   3 |5 |
-| Write SQL query to search defect | Farhana      |    4 |4 |
+| Write SQL query to search defect | Anand      |    3 |2 |
 | Documentation Auth process in the user guide. | Michael      |    2 |2 |
 
 **Enter Defect fix information**
 
 | **Task: Enter Defect fix information**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
-| Design UI for Defect Fix   | Sukhpartap| 2 |4 |
-| Create Data layer class for defect fix.     | Devdas      |   2 |5 |
-| Writing method for entering defect fix data in database table.| Farhana      |    4 |4 |
+| Design UI for Defect Fix   | Sukhpartap| 2 |3 |
+| Create Data layer class for defect fix.     | Devdas      |   3 |4 |
+| Writing method for entering defect fix data in database table.| Anand      |    2 |5 |
 | Documentation Auth process in the user guide. | Michael      |    2 |2 |
+
+**View Defect List and Defect Fix Details**
+
+| **Task:View Defect List and Defect Fix Details**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
+| ------------- |:-------------:| :-----:|-----:|
+| Design UI for Listing all Defect and Defect Fix Details   | Sukhpartap| 2 |3 |
+| Import data from Data layer class for defect fix.   | Devdas      |   4 |5 |
+|Document View  Defect List and Defect fix functionality in user guide.| Anand     |    2 |4 |
+|Document View  Defect List and Defect fix functionality in user guide. | Michael      |    4 |2 |
 
 **Defect Grouping**
 
-| **Task: Defect Grouping**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
+| **Task: Deployment Plan**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
-| Design Output Format   | Devdas| 2 |4 |
-| Code Group Listing functionality    | Devdas      |   2 |5 |
-|Create SQL query to list defects| Farhana      |    2 |4 |
+| Design Output Format   |Anand| 2 |3 |
+| Code Group Listing functionality    | Farhana |   4 |4 |
+|Create SQL query to list defects| Sukhpartap      |    2 |4 |
 | Document list functionality | Michael      |    2 |2 |
 
 **Create/Update/Delete Deployment Plan**
 
 | **Task: Functionalities**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
-| Creating Test Defect Data   | Devdas| 2 |4 |
-| Code Create/Update/Delete functionality    | Devdas      |   2 |5 |
-|Document Create/Update/Delete functionality| Farhana      |    2 |4 |
+| Creating Test Defect Data   | Devdas| 4 |4 |
+| Code Create/Update/Delete functionality    | Farhana      |   3 |5 |
+|Document Create/Update/Delete functionality| Michael     |    2 |2 |
 
 **View Deployment Plan List**
 
 | **Task: View Deployment Plan List**        | **Who**         | **Estimate (hr)**  |  **Actual (hr)**  |
 | ------------- |:-------------:| :-----:|-----:|
-| Design Output List   | Devdas| 3 |4 |
+| Design Output List   | Sukhpartap| 3 |4 |
 | Create Deployment Data    | Devdas      |   4 |5 |
-|Test Data| Farhana      |    2 |4 |
+|Test Data| Anand      |    2 |3 |
 | Document Deployment List Data | Michael      |    2 |2 |
 
 ### Additional Documentation
