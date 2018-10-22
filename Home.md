@@ -1,4 +1,4 @@
-Welcome to the cm automation wiki!
+Welcome to the cmautomation wiki!
 
 ##  CM AUTOMATION TOOL
 ### Table of Contents
