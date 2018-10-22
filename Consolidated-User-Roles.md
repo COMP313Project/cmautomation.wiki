@@ -2,7 +2,7 @@
 
 Show the consolidated user roles (see Figure 2). Discuss the results of Figure 2, focusing on why some roles were merged, removed, and/or added.
 
-https://lh3.googleusercontent.com/NAra3EGbXY6B5fYK3S6P-Xkm1VCCQviNJyY6Jl2_kqrhslQ93A0oC7OPjb6kWtZl7pHeGCT-QhTaFYxC07tmK3uiAIhzVkcfEqfg7SoXumuyXyfVwepOXFR_QZrJTT5QjXwdT__K
+![](https://lh3.googleusercontent.com/NAra3EGbXY6B5fYK3S6P-Xkm1VCCQviNJyY6Jl2_kqrhslQ93A0oC7OPjb6kWtZl7pHeGCT-QhTaFYxC07tmK3uiAIhzVkcfEqfg7SoXumuyXyfVwepOXFR_QZrJTT5QjXwdT__K)
 
 Figure-2 is the consolidated list where we removed some of the roles. 
 
