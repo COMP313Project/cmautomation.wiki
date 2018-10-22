@@ -1,0 +1,1 @@
+The new system will synchronise data flow throughout the system significantly by eliminating loss of data. The implementation of automated system to store and retrieve fix information, plan from admin, configuration management analyst, technical systems analyst, quality assurance and users making Configuration Management process more efficient.
