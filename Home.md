@@ -12,3 +12,6 @@ Welcome to the cmautomation wiki!
   * [Description of User Roles and Persona](Description-of-User-Roles-and-Persona)
   * [Additional-Documentation](Additional-Documentation)
 - [Release 1.0](Release-1.0)
+ * [ Iteration Plan (Release 1.0)](Iteration Plan)
+ * [Brainstorm and Group](Brainstorm-and-Group)
+ * [Brainstorm and Group](Brainstorm-and-Group)
