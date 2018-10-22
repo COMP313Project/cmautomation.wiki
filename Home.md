@@ -21,3 +21,4 @@ Welcome to the cmautomation wiki!
 - [Conclusions and Recommendation](Conclusions-and-Recommendations)
 - [Credits, License, AND References](CREDITS,-LICENSE,-AND-REFERENCES)
 - [Appendix A](Appendix-A)
+- [Appendix B](Appendix-B)
