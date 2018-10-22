@@ -32,7 +32,7 @@ Release 1- Iteration 2:
 | 3. | A user can search deployment list plan using Application and Deployment Title.      |    20 |
 
 
-|Release 1|
+| Release 1|
 |:-------------:|
 |**Iteration 1**|
 |User can login with proper credential|
