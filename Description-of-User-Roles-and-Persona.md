@@ -45,4 +45,4 @@
 * Level of proficiency with computer and software: Expert
 * Level of proficiency with the new system: Expert
 * User goal:
-Some of the users will only be interested in reviewing all or some of the information stored in the system. For example: project manager, business analyst. This role will allow them to view all the information in the system but not to add or update anything.   
+  * Some of the users will only be interested in reviewing all or some of the information stored in the system. For example: project manager, business analyst. This role will allow them to view all the information in the system but not to add or update anything.   
