@@ -60,3 +60,13 @@
 ### Additional Documentation
 
 https://photos.app.goo.gl/JKa8brCppbPXo8ND2
+
+### Progress Monitoring
+
+|        | **Iteration 1**         | **Iteration 2**  | 
+| ------------- |:-------------:|-----:|
+| Story points at start of iteration   | 105| 92 |
+| Completed during iteration   | 45| 48 |
+| Changed estimates   | 12| 5 |
+| Story points from new stories  | 20| 7 |
+| **Story points at the end of the iteration**  | **92**| **56** |
