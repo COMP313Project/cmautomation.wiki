@@ -23,3 +23,4 @@ Welcome to the cmautomation wiki!
 - [Appendix A](Appendix-A)
 - [Appendix B](Appendix-B)
 - [Testing Procedures](Testing-Procedures)
+- [Appendix C](Appendix-C)
