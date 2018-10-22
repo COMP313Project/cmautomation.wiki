@@ -16,5 +16,5 @@ Welcome to the cmautomation wiki!
   * [Iteration Plan](Iteration-Plan)
   * [Acceptance Tests](Acceptance-Tests)
 - [Release 2.0](Release-Plan-2.0)
-  * [Iteration Plan](Iteration-Plan)
-  * [Acceptance Tests](Acceptance-Tests)
+  * [Iteration Plan](Iteration-Plan-2.0)
+  * [Acceptance Tests](Acceptance-Tests-2.0)
