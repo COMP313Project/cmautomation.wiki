@@ -12,8 +12,9 @@ Welcome to the cmautomation wiki!
   * [Description of User Roles and Persona](Description-of-User-Roles-and-Persona)
   * [Additional-Documentation](Additional-Documentation)
 - [Release 1.0](Release-1.0)
-  * [Release Plan 1.0](Release-Plan-1.0)
+  * [Release Plan](Release-Plan-1.0)
   * [Iteration Plan](Iteration-Plan)
   * [Acceptance Tests](Acceptance-Tests)
 - [Release 2.0](Release-Plan-2.0)
-  
+  * [Iteration Plan](Iteration-Plan)
+  * [Acceptance Tests](Acceptance-Tests)
