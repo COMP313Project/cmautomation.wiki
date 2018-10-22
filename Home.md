@@ -19,3 +19,4 @@ Welcome to the cmautomation wiki!
   * [Iteration Plan](Iteration-Plan-2.0)
   * [Acceptance Tests](Acceptance-Tests-2.0)
 - [Conclusions and Recommendation](Conclusions-and-Recommendations)
+- [CREDITS, LICENSE, AND REFERENCES](CREDITS, LICENSE, AND REFERENCES)
