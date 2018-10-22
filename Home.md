@@ -8,5 +8,5 @@ Welcome to the cmautomation wiki!
 - [Introduction](#Introduction)
 - [Methodology and Results](#Methodology-and-Results)
   * [Brainstorm and Group](#Brainstorm-and-Group)
-    + [Sub-sub-heading](#sub-sub-heading-2)
+    + [Consolidated User Roles](#Consolidated-User-Roles)
 
