@@ -22,15 +22,15 @@ Includes:
 
 4. The user will be able to search any defect-fix/change in the system
 
+5. Functionality of building deployment/release schedule.
+
+6. Role based user access functionality.
+
 Omitted:
 
 1. Exporting data to PDF, word and excel format
 
-2. Functionality of building deployment/release schedule.
-
-3. Role based user access functionality.
-
-4. Report generation & printing functionalities. 
+2. Report generation & printing functionalities. 
 
 **What is your objective?**
 
@@ -46,11 +46,4 @@ To deliver a project with the following specification
 
 *  Test data
 
-**What unique problems were encountered in doing or interpreting the work?** 
 
-User roles and hierarchy was the challenging part of the project to brainstorm. 
-
-**Are there unique approaches in the study?**
-
-Agile and Scrum Methodologies were used to approach the project and with the usage of Java EE, the project was delivered.
-
