@@ -47,7 +47,7 @@
 
 ### Additional Documentation
 
-https://photos.app.goo.gl/JKa8brCppbPXo8ND2
+
 
 ### Progress Monitoring
 
