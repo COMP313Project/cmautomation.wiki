@@ -4,6 +4,4 @@ After story writing workshop for each user role, following is the consolidated l
 
 ![](https://lh3.googleusercontent.com/NAra3EGbXY6B5fYK3S6P-Xkm1VCCQviNJyY6Jl2_kqrhslQ93A0oC7OPjb6kWtZl7pHeGCT-QhTaFYxC07tmK3uiAIhzVkcfEqfg7SoXumuyXyfVwepOXFR_QZrJTT5QjXwdT__K)
 
-**Additional Documentation**
 
-https://www.youtube.com/watch?v=WaFKH7WGIg8
