@@ -1,12 +1,12 @@
 ## Release Plan 1.0
 
 Release 1- Iteration 1: 
-* Length: 14 Days
-* Release Date: March 10th 2018
+* Length: 
+* Release Date: September 25th 2018
 
 Release 1- Iteration 2: 
-* Length: 14 Days
-* Release Date: March 24th 2018
+* Length:
+* Release Date: October 30th 2018
 
 ### PRIORITIES
 **Must Have**
