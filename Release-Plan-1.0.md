@@ -18,9 +18,23 @@ Release 1- Iteration 2:
 
 | **SL**        | **Story**         | **Estimate (hr)**  |
 | ------------- |:-------------:| -----:|
-| 1.      | User can search defect list using the application| 15 |
-| 2.      | A user can view the defect dependency while creating deployment plan      |   18 |
-| 3. | A user can search deployment list plan using Application and Deployment Title.      |    20 |
+
+
+Release 1
+Iteration 1
+User can login with proper credential
+Admin can add new user to the system
+Defects must be imported on the system for system to start its functionality or process. For now, defect information is created manually in the database.
+Admin user can create/update/delete Environment information
+Admin user can create/update/delete Vendor Environment
+Admin user can create/update/delete Application information and map it to vendors
+Iteration 2
+A user can view defects list
+A user can search defect with defect ID.
+CMA can enter defect fix information for each defect.
+CMA can group defects for deployment.
+CMA can Create/Update/Delete the deployment plan for different application and environments.
+
 
 
 | Release 1|
