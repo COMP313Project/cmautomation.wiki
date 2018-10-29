@@ -1,8 +1,6 @@
 ### Additional Documentation
 
-https://www.youtube.com/watch?v=gmI06ALmp5E
 
----
 Admin:
 
 Admin can Create/Update/Delete use.
