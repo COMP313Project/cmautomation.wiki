@@ -19,7 +19,6 @@ Release 1- Iteration 2:
 | **SL**        | **Story**         | **Estimate (hr)**  |
 | ------------- |:-------------:| -----:|
 
-
 Release 1
 Iteration 1
 User can login with proper credential
@@ -34,6 +33,7 @@ A user can search defect with defect ID.
 CMA can enter defect fix information for each defect.
 CMA can group defects for deployment.
 CMA can Create/Update/Delete the deployment plan for different application and environments.
+
 
 
 
