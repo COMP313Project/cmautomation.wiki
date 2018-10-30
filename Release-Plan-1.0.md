@@ -32,7 +32,7 @@ Release 1- Iteration 2:
 |Admin user can create/update/delete Application information and map it to vendors|
 |**Iteration 2**|
 |A user can view defects list|
-|A user can search defect with defect ID.|
+|A user can search defect.|
 |CMA can enter defect fix information for each defect.|
 |CMA can group defects for deployment.|
 |CMA can Create/Update/Delete the deployment plan for different application and environments.|
