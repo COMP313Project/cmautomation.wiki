@@ -8,7 +8,5 @@
 | | | |
 | | | |
 | | | |
-| User can login with proper credential	| Positive test: User logs in with correct username and Password 
-***
-Negative test: User logs in with incorrect username and correct Password  Negative test: User logs in with correct username and incorrect Password |	 |
+| User can login with proper credential	| Positive test: User logs in with correct username and Password    Negative test: User logs in with incorrect username and correct Password  Negative test: User logs in with correct username and incorrect Password |	 |
 | Admin can add new user to the system	| Database administrator can create user and assign role to the user directly in database. |	|
