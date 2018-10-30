@@ -10,3 +10,5 @@
 | | | |
 | User can login with proper credential	| Positive test: User logs in with correct username and Password    Negative test: User logs in with incorrect username and correct Password  Negative test: User logs in with correct username and incorrect Password |	 |
 | Admin can add new user to the system	| Database administrator can create user and assign role to the user directly in database. |	|
+|Defects must be imported on the system for system to start its functionality or process. For now, defect information is created manually in the database.	|Database administrator can run the script to create defects in the database. |	|
+
