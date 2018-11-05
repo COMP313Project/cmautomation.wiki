@@ -21,14 +21,12 @@
 | **User Story**  | 
 |:-------------:|
 |User can login with proper credential|
-|** Acceptance Test(s) **|
+| **Acceptance Test(s)** |
 |:-------------:|
-|Positive test: User logs in with correct username and Password
-
-Negative test: User logs in with incorrect username and correct Password
-
-Negative test: User logs in with correct username and incorrect Password |
-|**Name(s) of Contributing Developer(s)**|
+|Positive test: User logs in with correct username and Password|
+|Negative test: User logs in with incorrect username and correct Password|
+|Negative test: User logs in with correct username and incorrect Password |
+| **Name(s) of Contributing Developer(s)** |
 |:-------------:|
 |Devdas, Meer| 
 
