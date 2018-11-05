@@ -32,24 +32,28 @@
 |Database administrator can run the script to create defects in the database. |
 | **Name(s) of Contributing Developer(s)** |
 |Farhana| 
-
 | **User Story**  | 
-||
+|Admin user can create/update/delete Environment information|
 | **Acceptance Test(s)** |
-||
-||
-| |
+|Positive test: Admin user can access the “Environment Information” UI after login with his credential. |
+|Positive test: Admin can create new “Environment” by providing name and description |  
+|Positive test: Admin can update existing “Environment” information by updating name or description| 
+|Positive test: Admin can delete existing “Environment” information if it is not related to any deployment plan| 
+|Negative test: Admin cannot delete existing “Environment” information if it is already related to any deployment plan|
+|Negative test: Admin cannot create/update “Environment” information without providing name or description.|
 | **Name(s) of Contributing Developer(s)** |
-|| 
-
+|Farhana, Devdas, Dinesh| 
 | **User Story**  | 
-||
+|Admin user can create/update/delete Vendor Information|
 | **Acceptance Test(s)** |
-||
-||
-| |
+|Positive test: Admin user can access the “Vendor Information” UI after login with his credential.|
+|Positive test: Admin can create new “Vendor” by providing name and description|
+|Positive test: Admin can update existing “Vendor” information by updating name or description|
+|Positive test: Admin can delete existing “Vendor” information if it is not related to any Application|
+|Negative test: Admin cannot delete existing “Vendor” information if it is already related to any Application|
+|Negative test: Admin cannot create/update “Vendor” information without providing name or description.|
 | **Name(s) of Contributing Developer(s)** |
-|| 
+|Devdas, Michael| 
 
 | **User Story**  | 
 ||
