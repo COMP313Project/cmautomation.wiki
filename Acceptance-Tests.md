@@ -54,24 +54,24 @@
 |Negative test: Admin cannot create/update “Vendor” information without providing name or description.|
 | **Name(s) of Contributing Developer(s)** |
 |Devdas, Michael| 
-
 | **User Story**  | 
-||
+|Admin user can create/update/delete Application information and map it to vendors|
 | **Acceptance Test(s)** |
-||
-||
-| |
+|Positive test: Admin user can access the “Application Information” UI after login with his credential.|
+|Positive test: Admin can create new “Application” by providing name and description|
+|Positive test: Admin can update existing “Application” information by updating name or description|
+|Positive test: Admin can delete existing “Application” information if it is not related to any defect yet|
+|Positive test: Admin can select “Vendor” for the “Application” |
+|Negative test: Admin cannot delete existing “Application” information if it is already related to any defect|
+|Negative test: Admin cannot create/update “Application” information without providing name or description.|
 | **Name(s) of Contributing Developer(s)** |
-|| 
-
+|Farhana, Michael | 
 | **User Story**  | 
-||
+|A user can view defects list|
 | **Acceptance Test(s)** |
-||
-||
-| |
+|Positive test: Any user can access the “Defects List” UI after login with his credential.|
 | **Name(s) of Contributing Developer(s)** |
-|| 
+|Devdas, Meer| 
 
 | **User Story**  | 
 ||
