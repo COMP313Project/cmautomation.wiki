@@ -74,6 +74,34 @@
 |Devdas, Meer| 
 
 | **User Story**  | 
+|A user can search defect.|
+| **Acceptance Test(s)** |
+|Positive test: Any user can search Defect with defectId or any keyword or string inside the defect description |
+|Negative test: User does not get any search result if defect Id or Search String is not valid|
+| **Name(s) of Contributing Developer(s)** |
+|Devdas, Farhana|
+| **User Story**  | 
+|CMA can enter defect fix information for each defect.|
+| **Acceptance Test(s)** |
+|Positive test: CMA can acess the “Defect Fix Detail” UI after login with his credential.|
+|Positive test: CMA can create new “Defect” by providing all required information|
+|Positive test: CMA can update “Defect fix Detail” by updating required information|
+|Positive test: CMA can update status “Defect fix Detail” by updating to next possible status|
+|Negative test: CMA cannot update status of “Defect fix Detail” to previous status|
+| **Name(s) of Contributing Developer(s)** |
+|Farhana | 
+| **User Story**  | 
+|CMA can group defects for deployment and can Create/Update/Delete the deployment plan for different application and environments.|
+| **Acceptance Test(s)** |
+|Positive test: CMA can access “Deployment Plan” UI after login with his credential.|
+|Positive test: CMA can create deployment plan by providing mandatory information and selecting multiple defects which already have fix information. |
+|Negative test: CMA cannot select defect for deployment which has already been deployed. |
+|Negative test: CMA can cannot create “Deployment Plan” without planning to deploy in all available environments. |
+|Negative test: CMA can cannot plan deploy in test environments before deploying in Dev environments.|
+|Negative test: CMA can cannot plan deploy in Production environment before deploying in Test environments. |
+| **Name(s) of Contributing Developer(s)** |
+|Devdas, Farhana, Meer| 
+| **User Story**  | 
 ||
 | **Acceptance Test(s)** |
 ||
