@@ -19,6 +19,7 @@
 ```
 
 | **User Story**  | 
+|:-------------:|
 |User can login with proper credential|
 | **Acceptance Test(s)** |
 |Positive test: User logs in with correct username and Password|
