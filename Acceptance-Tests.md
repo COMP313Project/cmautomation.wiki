@@ -72,7 +72,6 @@
 |Positive test: Any user can access the “Defects List” UI after login with his credential.|
 | **Name(s) of Contributing Developer(s)** |
 |Devdas, Meer| 
-
 | **User Story**  | 
 |A user can search defect.|
 | **Acceptance Test(s)** |
