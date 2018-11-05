@@ -18,17 +18,18 @@
 - this text is highlighted in red
 ```
 
-| **Use Story**  | 
+| **User Story**  | 
+|:-------------:|
 |User can login with proper credential|
 |** Acceptance Test(s) **|
-|
-Positive test: User logs in with correct username and Password
+|:-------------:|
+|Positive test: User logs in with correct username and Password
 
 Negative test: User logs in with incorrect username and correct Password
 
-Negative test: User logs in with correct username and incorrect Password 
-|
+Negative test: User logs in with correct username and incorrect Password |
 |**Name(s) of Contributing Developer(s)**|
+|:-------------:|
 |Devdas, Meer| 
 
 
