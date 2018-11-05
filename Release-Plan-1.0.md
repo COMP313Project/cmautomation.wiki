@@ -26,7 +26,8 @@ Release 1- Iteration 2:
 |**Iteration 1**|
 |User can login with proper credential|
 |Admin can add new user to the system|
-|Defects must be imported on the system for system to start its functionality or process. For now, defect information is created manually in the database.|
+|Defects must be imported on the system for system to start 
+its functionality or process. For now, defect information is created manually in the database.|
 |Admin user can create/update/delete Environment information |
 |Admin user can create/update/delete Vendor Information|
 |Admin user can create/update/delete Application information and map it to vendors|
