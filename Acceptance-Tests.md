@@ -1,4 +1,4 @@
-| **# User Story**  | 
+| **User Story**  | 
 |:-------------:|
 |User can login with proper credential|
 | **Acceptance Test(s)** |
