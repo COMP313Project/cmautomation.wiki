@@ -10,6 +10,7 @@
   * [Release Plan](Release-Plan-1.0)
   * [Iteration Plan](Iteration-Plan)
   * [Acceptance Tests](Acceptance-Tests)
+  * [Video Acceptance Test](Video-test)
 - [Release 2.0 Plan](Release-Plan-2.0)
   * [Iteration Plan](Iteration-Plan-2.0)
   * [Acceptance Tests](Acceptance-Tests-2.0)
